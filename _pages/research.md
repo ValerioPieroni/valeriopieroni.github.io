@@ -10,19 +10,19 @@ author_profile: false
 
 <hr style = "height:0.5px;border-width:0;color:gray;background-color:rgb(216,216,216)">
 
-<span style="color:rgb(78,116,192);">**The Macroeconomic Effects of Wealth Redistribution**</span> <br>
+<span style="color:rgb(27,39,113);">**The Macroeconomic Effects of Wealth Redistribution**</span> <br>
 [[Working Paper](/upload/wp/toptax.pdf)] 
 <br> 
 
-<span style="color:rgb(78,116,192);">**The Marginal Propensity to Consume in Behavioral Macroeconomics**</span> (with Giovanni Violante) <br> 
+<span style="color:rgb(27,39,113);">**The Marginal Propensity to Consume in Behavioral Macroeconomics**</span> (with Giovanni Violante) <br> 
 [[Working Paper](/upload/wp/behavioral_hank.pdf)] 
 <br> 
 
-<span style="color:rgb(78,116,192);">**How Much Does HANK Spend? Consumption Dynamics with Lumpy Durables**</span> <br>
+<span style="color:rgb(27,39,113);">**How Much Does HANK Spend? Consumption Dynamics with Lumpy Durables**</span> <br>
 [[Working Paper](/upload/wp/hank_mpx.pdf)] 
 <br> 
 
-<span style="color:rgb(78,116,192);">**Monetary Policy and the Dynamics of the Wealth Distribution**</span> <br>
+<span style="color:rgb(27,39,113);">**Monetary Policy and the Dynamics of the Wealth Distribution**</span> <br>
 [[Working Paper](/upload/wp/mp_hank.pdf)] 
 <br> 
 
@@ -30,7 +30,7 @@ author_profile: false
 
 <hr style = "height:0.5px;border-width:0;color:gray;background-color:rgb(216,216,216)">
 
-<span style="color:rgb(78,116,192);">**Energy Shortages and Aggregate Demand: Output Loss and Unequal Burden from HANK**</span>  <br> 
+<span style="color:rgb(27,39,113);">**Energy Shortages and Aggregate Demand: Output Loss and Unequal Burden from HANK**</span>  <br> 
 Valerio Pieroni, <em>European Economic Review, 2023, Volume 154, 104428 </em> <br> 
 [[Working Paper](/upload/wp/energy_hank.pdf)] [[Published Version](https://doi.org/10.1016/j.euroecorev.2023.104428)] [[Online Appendix](/upload/wp/energy_hank_appendix.pdf)]
 <br> 

@@ -23,6 +23,7 @@ author_profile: false
 <br> 
 
 <span style="color:rgb(27,39,113);">**Monetary Policy and the Dynamics of the Wealth Distribution**</span> <br>
+Conditionally Accepted, <em>American Economic Journal: Macroeconomics </em> <br>
 [[Working Paper](/upload/wp/mp_hank.pdf)] 
 <br> 
 
